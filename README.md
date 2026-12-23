@@ -13,11 +13,21 @@
 | `02` | **[Jumbox Games](https://playjumbox.com)** | Free online games, straight in the browser | Web |
 | `03` | **[DiscordHub](https://discordhub.app)** | Discord servers, bots, emojis and stickers | Web |
 
+### Free guides
+
+Short, open source, and every example is really run.
+
+| Guide | What it does |
+| :-- | :-- |
+| **[errors-explained](https://github.com/Babouche06610/errors-explained)** | Common error messages, what they mean and how to fix them |
+| **[luau-by-example](https://github.com/Babouche06610/luau-by-example)** | Learn Luau, the language of Roblox |
+
 ### On the workbench
 
 ```text
 [ ] a suite of free Windows apps, written in Rust
 [ ] Roblox games
+[ ] six more free guides, coming in January
 ```
 
 ### Toolbox

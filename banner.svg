@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" role="img" aria-label="BOX² Studio, by Babouche">
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:18px}.d{font-size:13px;fill:#7a6ca8}
+.s{fill:none;stroke:#b79bff;stroke-width:5;stroke-dasharray:1;animation:s 1.6s ease-in-out both}
+.f{animation:f .7s 1.5s ease-out both}.f2{animation-delay:1.75s}.f3{animation-delay:2s}
+.l{animation:o .01s both}.w{animation:o .6s 1.9s both}.c{animation:k 1.1s steps(1) infinite}
+@keyframes s{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes f{from{opacity:0;transform:translateY(-40px)}to{opacity:1;transform:none}}
+@keyframes o{from{opacity:0}to{opacity:1}}@keyframes k{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path fill="#0d0b16" d="M0 0H1280V440H0Z"/><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#181328"/></pattern><path fill="url(#g)" d="M0 0H1280V440H0Z"/>
+<g transform="translate(150 45) scale(.35)"><path d="M497 30L906 262V726L497 958L88 726V262Z" fill="none" stroke="#3a2c6b" stroke-width="4" stroke-dasharray="14 10"/><path d="M88 262L906 726M906 262L88 726M497 30V958" stroke="#2a2050" stroke-width="3"/>
+<path class="f f1" fill="#c9b6ff" d="M146 236L492 54L868 250V392L554 574L412 498L720 324L492 202L290 302Z"/><path class="f f2" fill="#7c4dff" d="M110 372L270 458V662L474 782V932L108 730Z"/><path class="f f3" fill="#9d7bff" d="M604 582L742 504L886 582V728L502 932V778L740 652Z"/>
+<path class="s" pathLength="1" d="M146 236L492 54L868 250V392L554 574L412 498L720 324L492 202L290 302Z"/><path class="s" pathLength="1" d="M110 372L270 458V662L474 782V932L108 730Z"/><path class="s" pathLength="1" d="M604 582L742 504L886 582V728L502 932V778L740 652Z"/></g>
+<path d="M181 402H467M181 396V408M467 396V408M112 56V380M106 56H118M106 380H118" stroke="#4a3b80"/>
+<text class="d" x="324" y="424" text-anchor="middle">BOX x BOX</text><text class="d" transform="translate(98 218) rotate(-90)" text-anchor="middle">30° ISO</text>
+<g class="w" fill="#fff" transform="translate(613 -294) scale(.38)"><path fill-rule="evenodd" d="M18 997H222Q262 997 262 1036Q262 1066 244 1074Q264 1084 264 1112Q264 1155 222 1155H18ZM72 1033V1057H196Q208 1057 208 1045Q208 1033 196 1033ZM72 1092V1118H198Q211 1118 211 1105Q211 1092 198 1092ZM368 997H518Q568 997 568 1047V1105Q568 1155 518 1155H368Q318 1155 318 1105V1047Q318 997 368 997ZM394 1033Q370 1033 370 1057V1094Q370 1118 394 1118H494Q518 1118 518 1094V1057Q518 1033 494 1033ZM615 997H690L752 1046L815 997H890L790 1075L890 1155H815L752 1105L690 1155H615L715 1075Z"/><path fill="none" stroke="#fff" stroke-width="19" d="M928 1002V996Q928 982 944 982H996Q1011 982 1011 996V1002Q1011 1013 998 1014L944 1020Q928 1022 928 1036V1055H1020"/></g>
+<text class="w" x="620" y="185" style="font-size:22px;letter-spacing:11px" fill="#b79bff">STUDIO</text><text class="w" x="800" y="185" fill="#cfc7e6">by Babouche</text>
+<path d="M620 214H1160" stroke="#3a2c6b"/>
+<text class="l" style="animation-delay:2.60s" x="620" y="262" fill="#f4f0ff" xml:space="preserve">$ box2 build --release</text><text class="l" style="animation-delay:3.05s" x="620" y="290" fill="#9a8fc0" xml:space="preserve">compiling  swapify        rust</text><text class="l" style="animation-delay:3.50s" x="620" y="318" fill="#9a8fc0" xml:space="preserve">deploying  jumbox-games   web</text><text class="l" style="animation-delay:3.95s" x="620" y="346" fill="#9a8fc0" xml:space="preserve">deploying  discordhub     web</text><text class="l" style="animation-delay:4.40s" x="620" y="374" fill="#b79bff" xml:space="preserve">finished   3 projects live</text><path class="c" fill="#b79bff" d="M620 390h10v18h-10z"/>
+</svg>

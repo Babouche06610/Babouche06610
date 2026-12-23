@@ -1,9 +1,34 @@
 <img src="banner.svg" alt="BOX² Studio, by Babouche" width="100%" />
 
-**BOX² Studio** is an indie dev studio run by Babouche. Free Windows apps, games, mods and websites.
+**BOX² Studio** is an indie studio from France. We make games, apps, mods, websites, music and motion design, and we share what we learn.
 
 [![Discord](https://img.shields.io/badge/Discord-0d0b16?style=flat-square&logo=discord&logoColor=b79bff)](https://discord.gg/krqDb83zG6)
 [![Support the studio](https://img.shields.io/badge/Support_the_studio-0d0b16?style=flat-square&logo=buymeacoffee&logoColor=b79bff)](https://buymeacoffee.com/box2studio)
+
+### About me
+
+Hi, I'm **Babouche**, 20 years old, founder and creator of BOX² Studio.
+
+I like making things from start to finish: the idea, the code, the look, and the sound that plays when you press the button. I never settled on one language, I take the one that fits the project.
+
+| | |
+| :-- | :-- |
+| **Code** | Websites, Windows apps, mods, Discord bots and Roblox games |
+| **Sound** | Music and sound design |
+| **Image** | Motion design and 3D in Blender |
+| **Community** | I run a Discord server with more than 12,000 members |
+
+Everything in the free guides below is open source. Use it, change it, learn from it. If you want to talk about a project or just say hi, [come to the Discord](https://discord.gg/krqDb83zG6).
+
+### The team
+
+| | |
+| :-- | :-- |
+| **Babouche** | Founder, lead developer |
+| **killian.maro** | Co-lead developer |
+| **slimecarlate** | CMO |
+| **SirMacFrog** | Designer |
+| **lilayo** | Administrator |
 
 ### Live projects
 
@@ -15,7 +40,7 @@
 
 ### Free guides
 
-Short, open source, and every example is really run.
+Short, open source, and tested: the code you copy is code that ran.
 
 | Guide | What it does |
 | :-- | :-- |
@@ -27,6 +52,11 @@ Short, open source, and every example is really run.
 | **[python-by-example](https://github.com/Babouche06610/python-by-example)** | Learn Python with short programs |
 | **[luau-by-example](https://github.com/Babouche06610/luau-by-example)** | Learn Luau, the language of Roblox |
 | **[luau-snippets](https://github.com/Babouche06610/luau-snippets)** | Small Roblox modules, ready to paste |
+| **[scam-check](https://github.com/Babouche06610/scam-check)** | Is this a scam? How to tell, and what to do if you fell for it |
+| **[discord-server-kit](https://github.com/Babouche06610/discord-server-kit)** | Rules, roles, permissions and a raid plan for your server |
+| **[sound-from-scratch](https://github.com/Babouche06610/sound-from-scratch)** | Free sound effects, each made with a few lines of Python |
+| **[motion-by-example](https://github.com/Babouche06610/motion-by-example)** | CSS animations you can see and copy |
+| **[one-file-sites](https://github.com/Babouche06610/one-file-sites)** | Complete websites in a single file, to put online for free |
 
 ### On the workbench
 
@@ -37,4 +67,4 @@ Short, open source, and every example is really run.
 
 ### Toolbox
 
-`Rust` `C#` `TypeScript` `Luau` `Blender`
+`Rust` `C#` `TypeScript` `JavaScript` `Python` `Luau` `HTML` `CSS` `Blender`

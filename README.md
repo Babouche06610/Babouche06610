@@ -40,7 +40,7 @@ Everything in the free guides below is open source. Use it, change it, learn fro
 
 ### Free guides
 
-Short, open source, and tested: the code you copy is code that ran.
+Short, open source, and written to be understood.
 
 | Guide | What it does |
 | :-- | :-- |

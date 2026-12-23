@@ -42,6 +42,7 @@ Everything in the free guides below is open source. Use it, change it, learn fro
 
 | Tool | What it does |
 | :-- | :-- |
+| **[windows-gravity](https://github.com/Babouche06610/windows-gravity)** | Your Windows windows fall down, run from your mouse or follow it like ducklings |
 | **[offline-devtools](https://github.com/Babouche06610/offline-devtools)** | 18 developer tools in one HTML file that cannot send your data anywhere |
 | **[termcard](https://github.com/Babouche06610/termcard)** | A text file becomes an animated terminal for your README |
 | **[roblox-model-check](https://github.com/Babouche06610/roblox-model-check)** | Finds backdoors in free Roblox models |

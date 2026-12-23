@@ -38,6 +38,14 @@ Everything in the free guides below is open source. Use it, change it, learn fro
 | `02` | **[Jumbox Games](https://playjumbox.com)** | Free online games, straight in the browser | Web |
 | `03` | **[DiscordHub](https://discordhub.app)** | Discord servers, bots, emojis and stickers | Web |
 
+### Free tools
+
+| Tool | What it does |
+| :-- | :-- |
+| **[offline-devtools](https://github.com/Babouche06610/offline-devtools)** | 18 developer tools in one HTML file that cannot send your data anywhere |
+| **[termcard](https://github.com/Babouche06610/termcard)** | A text file becomes an animated terminal for your README |
+| **[roblox-model-check](https://github.com/Babouche06610/roblox-model-check)** | Finds backdoors in free Roblox models |
+
 ### Free guides
 
 Short, open source, and written to be understood.

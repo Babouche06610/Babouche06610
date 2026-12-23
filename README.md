@@ -20,14 +20,19 @@ Short, open source, and every example is really run.
 | Guide | What it does |
 | :-- | :-- |
 | **[errors-explained](https://github.com/Babouche06610/errors-explained)** | Common error messages, what they mean and how to fix them |
+| **[git-rescue](https://github.com/Babouche06610/git-rescue)** | You broke something with Git: the commands to fix it |
+| **[tiny-from-scratch](https://github.com/Babouche06610/tiny-from-scratch)** | Git, a database, a neural network: rebuilt in about 100 lines each |
+| **[js-surprises](https://github.com/Babouche06610/js-surprises)** | JavaScript doing strange things, and what to write instead |
+| **[terminal-recipes](https://github.com/Babouche06610/terminal-recipes)** | Everyday terminal tasks and the command to copy |
+| **[python-by-example](https://github.com/Babouche06610/python-by-example)** | Learn Python with short programs |
 | **[luau-by-example](https://github.com/Babouche06610/luau-by-example)** | Learn Luau, the language of Roblox |
+| **[luau-snippets](https://github.com/Babouche06610/luau-snippets)** | Small Roblox modules, ready to paste |
 
 ### On the workbench
 
 ```text
 [ ] a suite of free Windows apps, written in Rust
 [ ] Roblox games
-[ ] six more free guides, coming in January
 ```
 
 ### Toolbox

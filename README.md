@@ -56,6 +56,7 @@ Short, open source, and written to be understood.
 | **[discord-server-kit](https://github.com/Babouche06610/discord-server-kit)** | Rules, roles, permissions and a raid plan for your server |
 | **[sound-from-scratch](https://github.com/Babouche06610/sound-from-scratch)** | Free sound effects, each made with a few lines of Python |
 | **[motion-by-example](https://github.com/Babouche06610/motion-by-example)** | CSS animations you can see and copy |
+| **[one-file-sites](https://github.com/Babouche06610/one-file-sites)** | Complete websites in a single file, to put online for free |
 
 ### On the workbench
 
